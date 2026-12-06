@@ -1,0 +1,73 @@
+version: "v0.4"
+project:
+  name: "tartaglia-nova-scientia-1537"
+  description: "Lean 4 (v4.36.0) formalization of La Nova Scientia, Libro Primo"
+  authors:
+    - "Formal Papers Project"
+  license: "Apache-2.0"
+sources:
+  - title: "La Nova Scientia, Libro Primo"
+    authors:
+      - "Niccol\u00f2 Tartaglia"
+    id: "tartaglia-nova-scientia-1537"
+    type: "book"
+    relationship: "formalizes"
+    license: "LicenseRef-PublicDomain"
+    author_endorsement: "n/a"
+    year: 1537
+    url: "https://it.wikisource.org/wiki/La_Nova_Scientia/Libro_primo"
+    source_category: "books"
+    venue: "Stephano da Sabio, Venice (1537)"
+    note: "First published Venice, 1537 (Stephano da Sabio); URL is the Wikisource transcription of the 1558 Venice edition. Public domain worldwide: first published 1537, before 1931 (US copyright term expired; Tartaglia d. 1557)."
+automation:
+  methods:
+    - method: "autonomous"
+      models:
+        - "Gemini"
+status:
+  scope: "complete"
+  axioms:
+    - propext
+    - Classical.choice
+    - Quot.sound
+  sorry_count: 0
+  sorry_in_definitions: 0
+  main_results:
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_I"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_I_cor_1"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_I_cor_2"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_II"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_II_part2_euclid"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_III"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_III_cor_1"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_III_cor_2"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_IV"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_V"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.TartagliaSystem.proposition_VI"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+    - declaration: "Papers.tartaglia_nova_scientia_1537.exists_nontrivial_tartagliaSystem"
+      file: "Papers/tartaglia_nova_scientia_1537/Main.lean"
+      sorry_count: 0
+review:
+  status: "agent-reviewed"
