@@ -1,5 +1,7 @@
 # La Nova Scientia, Libro Primo
 
+> This formalization is of the specific edition of the work recorded in [`formalization.yaml`](formalization.yaml). Other editions, translations, or subsequent revisions may differ. Any remarks here refer only to our attempt to formalize this specific version.
+
 Lean 4 (`v4.36.0`) formalization of `tartaglia-nova-scientia-1537` (Niccolò Tartaglia).
 
 ## Source & Attribution
